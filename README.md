@@ -4,9 +4,11 @@ An unofficial English fan translation patch for *Shin Koihime † Musou -Kakumei
 
 The patch covers the 16 main story chapters, character events, speaker names, menus, scene replay titles, and the battle interface. It requires a compatible Japanese Windows installation of the original game.
 
+This fan translation was made with AI assistance. Some lines may sound awkward or miss nuances in the Japanese. If a phrase seems unclear, unnatural, or inaccurate, please send us your feedback.
+
 ## Download
 
-The installer will be available from [GitHub Releases](https://github.com/vntransao-cmyk/son-go-english-patch/releases) once published.
+Get the installer, ZIP package, and SHA-256 checksums from [GitHub Releases](https://github.com/vntransao-cmyk/son-go-english-patch/releases).
 
 ## Installation
 
@@ -19,4 +21,4 @@ Keep the original game disc available if your edition requires it. To remove the
 
 ## Feedback
 
-Use [GitHub Issues](https://github.com/vntransao-cmyk/son-go-english-patch/issues) to report a problem. Include your patch version and the chapter, event, or menu where it occurred. For story spoilers, use a collapsed Details section.
+Use [GitHub Issues](https://github.com/vntransao-cmyk/son-go-english-patch/issues) to suggest wording changes, report a mistranslation, or flag an installation issue. Include your patch version, the chapter or event, and the English line or a screenshot if available. A suggested correction is welcome. For story spoilers, use a collapsed Details section.
